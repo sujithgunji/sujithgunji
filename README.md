@@ -1,6 +1,6 @@
-![Sujith Gunji under a starry sky with a copper moon over an ASCII mountain lake](art/night.svg)
+![An ASCII steam train crosses a bridge over moonlit water](art/night.svg)
 
-I’m **Sujith Gunji**. I build tools for exploring code and controlling a computer from a phone.
+I build tools for exploring code and controlling a computer from a phone.
 
 <a href="https://github.com/sujithgunji/Code-Scout"><img src="art/Code-Scout.svg" width="49%" alt="Code-Scout"></a> <a href="https://github.com/sujithgunji/PocketDesk"><img src="art/PocketDesk.svg" width="49%" alt="PocketDesk"></a>
 

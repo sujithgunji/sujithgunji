@@ -1,61 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 240" width="546" height="240">
-<style>text{font:12px 'Courier New',monospace;font-weight:bold;white-space:pre}@media(prefers-reduced-motion:no-preference){.glow{animation:pulse 3s infinite alternate}.wave{animation:pulse 2s -1s infinite alternate-reverse}@keyframes pulse{from{opacity:.38}to{opacity:1}}}</style>
-<rect width="100%" height="100%" rx="16" fill="#080c19"/>
-<text x="329" y="94" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="266" y="22" fill="#667cb6" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="455" y="58" fill="#384675" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="245" y="166" fill="#384675" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="357" y="70" fill="#506494" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="14" y="34" fill="#384675" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="266" y="34" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="70" y="46" fill="#667cb6" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="336" y="22" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="448" y="46" fill="#506494" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="98" y="130" fill="#667cb6" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="469" y="214" fill="#384675" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="105" y="106" fill="#506494" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+</text>
-<text x="315" y="22" fill="#667cb6" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="273" y="166" fill="#a7c5fa" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="308" y="70" fill="#a7c5fa" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="182" y="166" fill="#a7c5fa" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="420" y="154" fill="#384675" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="329" y="190" fill="#667cb6" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="371" y="106" fill="#506494" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="294" y="166" fill="#667cb6" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+</text>
-<text x="525" y="58" fill="#506494" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="196" y="154" fill="#506494" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+</text>
-<text x="399" y="130" fill="#667cb6" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="91" y="226" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="84" y="22" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+</text>
-<text x="469" y="34" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="259" y="94" fill="#a7c5fa" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="434" y="118" fill="#384675" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="259" y="226" fill="#a7c5fa" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="203" y="58" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+</text>
-<text x="329" y="142" fill="#a7c5fa" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="224" y="22" fill="#667cb6" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="21" y="58" fill="#a7c5fa" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="273" y="58" fill="#506494" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:</text>
-<text x="504" y="202" fill="#506494" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="336" y="214" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="469" y="70" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="203" y="178" fill="#506494" class="" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="378" y="178" fill="#667cb6" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="210" y="226" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="518" y="118" fill="#667cb6" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">*</text>
-<text x="77" y="106" fill="#384675" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="364" y="34" fill="#506494" class="wave" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="525" y="82" fill="#667cb6" class="glow" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-<text x="126" y="22" fill="#ffb480" class="" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       .-----------------------.</text>
-<text x="126" y="34" fill="#ffb480" class="" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | .-------------------. |</text>
-<text x="126" y="46" fill="#ffb480" class="" textLength="224" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | |                   | |</text>
-<text x="126" y="58" fill="#ffb480" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | |   &gt;_        .----------.</text>
-<text x="126" y="70" fill="#ffb480" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | |       )))   |   ----   |</text>
-<text x="126" y="82" fill="#ffb480" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | |             | .------. |</text>
-<text x="126" y="94" fill="#ffb480" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       | &#x27;-------------| |  /\  | |</text>
-<text x="126" y="106" fill="#ffb480" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     __&#x27;_______________| |  \/  | |</text>
-<text x="126" y="118" fill="#db737d" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    /______======______| &#x27;------&#x27; |</text>
-<text x="126" y="130" fill="#db737d" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    &#x27;------------------|    ()    |</text>
-<text x="126" y="142" fill="#db737d" class="" textLength="245" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       &#x27;----------&#x27;</text>
-<text x="28" y="22" fill="#778ec3" class="" textLength="14" lengthAdjust="spacingAndGlyphs" xml:space="preserve">02</text>
-<text x="273" y="207" text-anchor="middle" fill="#f0f6ff" style="font-size:28px">PocketDesk</text></svg>
+<style>
+text{font:bold 12px 'Courier New',monospace;white-space:pre}
+.comet{opacity:0} @media(prefers-reduced-motion:no-preference){
+.sky{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(24px)}}
+.star{animation:blink 3.6s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.2}50%{opacity:1}}
+.comet{opacity:0;animation:shoot 9s linear infinite}
+@keyframes shoot{0%{opacity:0}3%{opacity:1}15%{transform:translate(-324px,108px);opacity:0}100%{opacity:0}}
+.ripple{animation:flow 3s ease-in-out alternate infinite}
+@keyframes flow{from{transform:translateX(-16px);opacity:.55}to{transform:translateX(16px);opacity:1}}
+.cloud{animation:drift 8s ease-in-out alternate infinite}
+.lens{animation:search 5s ease-in-out infinite}
+@keyframes search{0%,100%{transform:translate(0,0)}35%{transform:translate(-42px,-12px)}70%{transform:translate(-21px,8px)}}
+.signal{animation:send 2s infinite}
+@keyframes send{0%,65%,100%{opacity:.12}25%,45%{opacity:1}}
+.cursor{animation:blink 1.2s steps(2) infinite}
+.float{animation:lift 3s ease-in-out alternate infinite}
+@keyframes lift{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+}
+</style>
+<rect width="100%" height="100%" rx="16" fill="#000000" />
+<g class="sky" style=""><text x="329" y="94" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.00s">.</text>
+<text x="266" y="22" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.73s">*</text>
+<text x="455" y="58" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.46s">.</text>
+<text x="245" y="166" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.19s">*</text>
+<text x="357" y="70" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.92s">.</text>
+<text x="14" y="34" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.65s">.</text>
+<text x="266" y="34" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.38s">.</text>
+<text x="70" y="46" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.11s">.</text>
+<text x="336" y="22" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.84s">.</text>
+<text x="448" y="46" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.57s">:</text>
+<text x="98" y="130" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.30s">:</text>
+<text x="469" y="214" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.03s">.</text>
+<text x="105" y="106" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.76s">+</text>
+<text x="315" y="22" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.49s">*</text>
+<text x="273" y="166" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.22s">.</text>
+<text x="308" y="70" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.95s">.</text>
+<text x="182" y="166" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.68s">.</text>
+<text x="420" y="154" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.41s">.</text>
+<text x="329" y="190" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.14s">.</text>
+<text x="371" y="106" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.87s">:</text>
+<text x="294" y="166" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.60s">+</text>
+<text x="525" y="58" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.33s">:</text>
+<text x="196" y="154" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.06s">+</text>
+<text x="399" y="130" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.79s">*</text>
+<text x="91" y="226" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.52s">*</text>
+<text x="84" y="22" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.25s">+</text>
+<text x="469" y="34" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.98s">.</text>
+<text x="259" y="94" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.71s">.</text>
+<text x="434" y="118" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.44s">.</text>
+<text x="259" y="226" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.17s">*</text>
+<text x="203" y="58" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.90s">+</text>
+<text x="329" y="142" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.63s">:</text>
+<text x="224" y="22" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.36s">*</text>
+<text x="21" y="58" fill="#f4f4f4" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.09s">*</text>
+<text x="273" y="58" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.82s">:</text>
+<text x="504" y="202" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.55s">.</text>
+<text x="336" y="214" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.28s">.</text>
+<text x="469" y="70" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.01s">*</text>
+<text x="203" y="178" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.74s">.</text>
+<text x="378" y="178" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.47s">.</text>
+<text x="210" y="226" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.20s">.</text>
+<text x="518" y="118" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-1.93s">*</text>
+<text x="77" y="106" fill="#5b5b5b" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-2.66s">.</text>
+<text x="364" y="34" fill="#7e7e7e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-3.39s">.</text>
+<text x="525" y="82" fill="#9e9e9e" class="star" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" style="animation-delay:-0.12s">.</text>
+</g><text x="28" y="22" fill="#b2b2b2" class="" textLength="14" lengthAdjust="spacingAndGlyphs" xml:space="preserve">02</text>
+<text x="273" y="207" text-anchor="middle" fill="#ffffff" style="font-size:28px">PocketDesk</text><g class="float" style=""><text x="126" y="22" textLength="224" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       .-----------------------.</text><text x="126" y="34" textLength="224" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | .-------------------. |</text><text x="126" y="46" textLength="224" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | |                   | |</text><text x="126" y="58" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | |   &gt;_        .----------.</text><text x="126" y="70" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | |             |   ----   |</text><text x="245" y="70" textLength="7" lengthAdjust="spacingAndGlyphs" fill="#ffffff" class="signal" style="animation-delay:0.0s">)</text><text x="252" y="70" textLength="7" lengthAdjust="spacingAndGlyphs" fill="#ffffff" class="signal" style="animation-delay:0.22s">)</text><text x="259" y="70" textLength="7" lengthAdjust="spacingAndGlyphs" fill="#ffffff" class="signal" style="animation-delay:0.44s">)</text><text x="126" y="82" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | |             | .------. |</text><text x="126" y="94" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">       | '-------------| |  /\  | |</text><text x="126" y="106" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">     __'_______________| |  \/  | |</text><text x="126" y="118" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">    /______======______| '------' |</text><text x="126" y="130" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">    '------------------|    ()    |</text><text x="126" y="142" textLength="245" lengthAdjust="spacingAndGlyphs" fill="#eeeeee" class="" style="">                       '----------'</text></g></svg>
